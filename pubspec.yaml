@@ -1,0 +1,18 @@
+name: loja_online_simples_flutter_supabase
+description: Loja Online Simples em Flutter/Dart integrada ao Supabase.
+publish_to: 'none'
+version: 3.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.0.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
