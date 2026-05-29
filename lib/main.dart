@@ -18,12 +18,12 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 const String supabaseUrl = String.fromEnvironment(
   'SUPABASE_URL',
-  defaultValue: 'https://SEU-PROJETO.supabase.co',
+  defaultValue: 'https://vebhmmkocjnwypdxupzd.supabase.co',
 );
 
 const String supabaseAnonKey = String.fromEnvironment(
   'SUPABASE_ANON_KEY',
-  defaultValue: 'COLE_AQUI_SUA_SUPABASE_ANON_KEY',
+  defaultValue: 'sb_publishable_lq6XVEO2fFb4uldYnLyn7w_Wl_RRG3z',
 );
 
 Future<void> main() async {
